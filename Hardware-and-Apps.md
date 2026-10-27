@@ -1,6 +1,6 @@
 # Hardware and app compatibility
 
-[Project](https://github.com/pukrvi/vibe-tv/wiki/Home) · [Feature status](https://github.com/pukrvi/vibe-tv/wiki/Features) · [Report your device](https://github.com/pukrvi/vibe-tv/blob/main/.github/ISSUE_TEMPLATE/hardware_report.yml)
+[Project](https://github.com/pukrvi/vibe-tv/blob/main/README.md) · [Feature status](https://github.com/pukrvi/vibe-tv/wiki/Features) · [Report your device](https://github.com/pukrvi/vibe-tv/blob/main/.github/ISSUE_TEMPLATE/hardware_report.yml)
 
 Reviewed October 27, 2026. Compatibility belongs to an exact device, firmware, app version and build. A logo on the dock proves neither playback nor resume support. “Not tested” is not a failure or a promise.
 

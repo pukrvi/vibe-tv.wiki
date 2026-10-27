@@ -1,10 +1,14 @@
 # Vibe TV feature stories
 
-[Project](https://github.com/pukrvi/vibe-tv/wiki/Home) · [Editable assets / video handoff](https://github.com/pukrvi/vibe-tv/wiki/Asset-Guide)
+[Project](https://github.com/pukrvi/vibe-tv/blob/main/README.md) · [Editable assets / video handoff](https://github.com/pukrvi/vibe-tv/wiki/Asset-Guide)
 
 Recommendations and Continue Watching are the headline product stories. Performance and an ad-free launcher with optional cleanup support them. This document describes actual behavior and keeps future work separate; it does not claim that Vibe TV is the first or only app offering these ideas.
 
 ## Recommendations
+
+![Current TMDB shelves, detail from an earlier TCL capture](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/recommendations-baseline.png)
+
+This image shows the existing TMDB implementation. Its [capture record](https://github.com/pukrvi/vibe-tv/wiki/Screenshots#current-recommendation-shelves-earlier-capture) identifies the crop and unknown source build. It is separate from the new engine image, which remains gated below.
 
 The landed baseline offers For You, Anime, Movies and TV Shows, with TMDB picks filtered to installed services and a long-OK hide action. It requires the configured TMDB key. This is the current product, not a promise that every service's private recommendation API or account history is available.
 

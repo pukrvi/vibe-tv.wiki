@@ -1,63 +1,77 @@
-# Vibe TV
+# Vibe TV documentation
 
-**No Ads, No Bloat, Only Vibes.**
+Use these guides to install Vibe TV, understand its features, or test it on another TV. This page is the GitHub Wiki's Home page. The README remains the shorter project introduction.
 
-An Android TV home for your apps, recommendations and unfinished watching. Built on [Free My TV](https://github.com/simbasjungles/free-my-tv), with credit to its creators.
+[Install](https://github.com/pukrvi/vibe-tv/wiki/Getting-Started) · [Feature status](https://github.com/pukrvi/vibe-tv/wiki/Features) · [Hardware and apps](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps) · [Contribute](https://github.com/pukrvi/vibe-tv/wiki/Contributing) · [Privacy](https://github.com/pukrvi/vibe-tv/wiki/Privacy) · [Security](https://github.com/pukrvi/vibe-tv/wiki/Security)
 
-[Install](https://github.com/pukrvi/vibe-tv/wiki/Getting-Started) · [Features](https://github.com/pukrvi/vibe-tv/wiki/Features) · [Hardware & apps](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps) · [Guides and screenshots](https://github.com/pukrvi/vibe-tv/wiki/Feature-Stories) · [Wiki](https://github.com/pukrvi/vibe-tv/wiki) · [Contribute](https://github.com/pukrvi/vibe-tv/wiki/Contributing)
+## Recommendations
 
-![Vibe TV on the tested TCL: shortcuts, weather, apps and Continue Watching](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/home-playback.png)
+![Existing TMDB recommendation shelves on the TCL](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/recommendations-baseline.png)
 
-TCL Android 12 capture from `3e382d0`. [Build details and provider limits](https://github.com/pukrvi/vibe-tv/wiki/Screenshots).
+The current For You, Anime, Movies and TV Shows shelves use TMDB picks filtered to installed services. This earlier TCL detail capture shows For You and Anime. The new Stremio/Kitsu engine remains in development; this image does not show that implementation.
 
-## Recommendations from your apps
+[Recommendation behavior and upcoming work](https://github.com/pukrvi/vibe-tv/wiki/Feature-Stories#recommendations) · [Capture provenance](https://github.com/pukrvi/vibe-tv/wiki/Screenshots#current-recommendation-shelves-earlier-capture)
 
-The current For You, Anime, Movies and TV Shows shelves use TMDB picks filtered to installed services. They need your TMDB key. Hold OK on a title to hide it.
+## Continue Watching
 
-A larger recommendation engine using Stremio catalogs is in development. Its new shelves and app routing will be documented after the implementation merges and passes device tests. [Recommendation guide and release status](https://github.com/pukrvi/vibe-tv/wiki/Feature-Stories#recommendations).
+![Continue Watching with artwork, titles and progress](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/feature-assets/continue-watching.png)
 
-## Continue Watching on Home
+The published TCL capture shows YouTube and Stremio artwork/progress. Reopening a specific title or saved position depends on the streaming app and build. Netflix and Prime have metadata limits; the separate saved-resume hotfix remains subject to its PR landing.
 
-See recent titles with artwork and progress, then choose a card with your remote. Enable it in Settings, Widgets, Continue Watching. Hold OK to remove a card.
+[Feature guide](https://github.com/pukrvi/vibe-tv/wiki/Feature-Stories#continue-watching) · [Provider results](https://github.com/pukrvi/vibe-tv/blob/main/PLAYBACK_STATUS.md) · [Hardware and app matrix](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps)
 
-YouTube and Stremio artwork/progress are verified on our TCL. Exact-title and saved-position reopening depend on the app; Netflix and Prime still have metadata limits. [Working examples and app-by-app results](https://github.com/pukrvi/vibe-tv/wiki/Feature-Stories#continue-watching).
+## Performance and complete comparisons
 
-## Performance on our TCL
+![Three-state Home response and available-memory comparison](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/performance/comparison.png)
 
-![Home response and available memory: Original Google TV, Vibe before optimization, and optimized Vibe](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/performance/comparison.png)
+![Percentage changes with their comparison baselines](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/performance/highlights.png)
 
-The snapshots show Home response changing from 219 to 90 ms and available memory from 680 to 782 MiB after optimization and a restart. These readings came from different conditions. The Google TV values are historical, and reboot/cache state affects RAM.
+![Actual About screen after optimization and restart](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/tcl-g10-about-performance.png)
 
-A separate controlled test measured warm Home returns at 80 versus 63 ms, about 21% lower. Better cold starts and typical frame times were not established. [Full data, percentage graphics and test method](https://github.com/pukrvi/vibe-tv/wiki/Performance).
+The Original Google TV readings are historical. The earlier Vibe readings came from the owner; optimized values followed a restart. These are snapshots under different conditions, not a controlled three-way benchmark. The separate warm-return test measured 80 versus 63 ms; better cold-start and typical frame times were not established.
+
+[Full results, raw values and recovery](https://github.com/pukrvi/vibe-tv/wiki/Performance) · [Image data and formulas](https://github.com/pukrvi/vibe-tv/blob/main/documentation/performance/README.md)
 
 ## Stremio catalog add-ons
 
-Two catalog integrations are being developed: Anime Kitsu and Streaming Catalogs. They supply discovery metadata; they are not a general plug-in installer or a video-stream resolver.
+![Anime Kitsu and Streaming Catalogs, two draft catalog adapters](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/feature-assets/catalog-addons.png)
 
-Contributors can build and test another catalog adapter in code. Support for an arbitrary add-on has to be verified; it is not promised by these two integrations. [Add-on scope and contribution requirements](https://github.com/pukrvi/vibe-tv/wiki/Add-ons).
+Anime Kitsu and Streaming Catalogs are the two adapters being developed. They read catalog metadata; arbitrary add-on installation and stream/subtitle execution are outside that draft.
 
-## Fewer launcher ads, optional cleanup
+[Add-on scope and contribution requirements](https://github.com/pukrvi/vibe-tv/wiki/Add-ons)
 
-Vibe TV has no sponsored launcher rows or autoplaying launcher promos. In the TCL support test, Google feedback, Play Movies and printing were disabled reversibly. Calendar sync and protected TV services stayed enabled.
+## Ads and optional collection
 
-Streaming apps keep their own ads and privacy practices. The cleanup does not block all TCL telemetry or provide a measured tracker-blocking count. [Visual comparison, audit and recovery](https://github.com/pukrvi/vibe-tv/wiki/Feature-Stories#ads-and-optional-collection).
+![Stock-home illustration compared with actual Vibe TV, with the privacy limits stated](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/feature-assets/privacy-and-ads.png)
 
-## Try it or contribute
+Vibe TV has no sponsored launcher rows. The TCL test also disabled optional Google feedback, Play Movies and printing reversibly. The comparison uses an upstream illustration and a real Vibe capture, not matched before/after tracker measurements. In-app ads and all TCL telemetry are not blocked.
 
-Follow [installation](https://github.com/pukrvi/vibe-tv/wiki/Getting-Started) to build this fork. A generic build has no private configuration or TMDB recommendations:
+[Audit and cleanup details](https://github.com/pukrvi/vibe-tv/wiki/Performance#cleanup-and-recovery) · [Privacy policy](https://github.com/pukrvi/vibe-tv/wiki/Privacy)
 
-```sh
-./build.sh --generic
-```
+## Settings, layout and themes
 
-Vibe TV 1, Simba (Free-My-TV) and Lamplight are selectable homes. Vibe TV 1 has section ordering and visibility controls; Google TV remains the recovery choice. The primary test target is TCL Smart TV Pro, Android 12, at 1920 × 1080. Other hardware and the inherited LG/Samsung builds need their own test reports.
+![Vibe TV home on the TCL](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/home-playback.png)
 
-Settings says Vibe TV; Android's installed app label remains Free My TV, package `io.freemytv`, APK `FreeMyTV.apk`. Updates need the same signing key. No tagged Vibe TV binary release is claimed here.
+![Theme picker](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/settings-themes.png)
 
-If you fork or test it, please report the exact model, firmware, commit and app versions, with what worked and what failed. Start with [CONTRIBUTING.md](https://github.com/pukrvi/vibe-tv/wiki/Contributing) or the [hardware report](https://github.com/pukrvi/vibe-tv/blob/main/.github/ISSUE_TEMPLATE/hardware_report.yml).
+![Home Layout controls](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/settings-sections.png)
 
-The wiki is generated from these same guides. [Publication workflow](https://github.com/pukrvi/vibe-tv/blob/main/documentation/WIKI.md) · [Editable assets and video plan](https://github.com/pukrvi/vibe-tv/wiki/Asset-Guide) · [Privacy](https://github.com/pukrvi/vibe-tv/wiki/Privacy) · [Security](https://github.com/pukrvi/vibe-tv/wiki/Security) · [Credits](https://github.com/pukrvi/vibe-tv/wiki/Credits)
+![Preferences](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/settings-preferences.png)
 
-[MIT license](https://github.com/pukrvi/vibe-tv/blob/main/LICENSE). Preserve upstream notices when redistributing.
+![Widgets](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/settings-widgets.png)
 
-Source: [README.md](https://github.com/pukrvi/vibe-tv/blob/main/README.md). This page is generated; edit the source guide.
+![Lamplight theme](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/theme-lamplight.png)
+
+![Simba original theme](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/theme-simba.png)
+
+Capture dates and build versions differ. The gallery labels each image, including historical theme evidence, branded app-art fallbacks and the earlier reboot capture.
+
+[Complete screenshot gallery and provenance](https://github.com/pukrvi/vibe-tv/wiki/Screenshots) · [Design and remote navigation](https://github.com/pukrvi/vibe-tv/wiki/Design) · [Settings verification](https://github.com/pukrvi/vibe-tv/blob/main/design/SETTINGS_VERIFICATION.md)
+
+## Build, test and contribute
+
+[Installation](https://github.com/pukrvi/vibe-tv/wiki/Getting-Started) covers Android TV plus the inherited webOS/Tizen packages. [Contributing](https://github.com/pukrvi/vibe-tv/wiki/Contributing) covers patches, translations and hardware reports. Device testing follows the [Android TV runbook](https://github.com/pukrvi/vibe-tv/blob/main/ANDROID_TV_TESTING.md); the [compatibility matrix](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps) states what was actually tested.
+
+[Editable SVG/PNG assets and the one-minute video plan](https://github.com/pukrvi/vibe-tv/wiki/Asset-Guide) · [Wiki publication from these same source files](https://github.com/pukrvi/vibe-tv/blob/main/documentation/WIKI.md) · [Credits and license](https://github.com/pukrvi/vibe-tv/wiki/Credits)
+
+Source: [documentation/INDEX.md](https://github.com/pukrvi/vibe-tv/blob/main/documentation/INDEX.md). This page is generated; edit the source guide.

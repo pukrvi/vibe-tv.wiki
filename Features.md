@@ -1,6 +1,6 @@
 # Feature register
 
-[Project](https://github.com/pukrvi/vibe-tv/wiki/Home) · [Compatibility](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps) · [Contributing](https://github.com/pukrvi/vibe-tv/wiki/Contributing)
+[Project](https://github.com/pukrvi/vibe-tv/blob/main/README.md) · [Compatibility](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps) · [Contributing](https://github.com/pukrvi/vibe-tv/wiki/Contributing)
 
 The October 27, 2026 integration combined Home `b920f4a`, playback `9d4473b` and Settings `e740614`. Later Settings polish, branded fallbacks and TCL optimization are recorded in the linked reports. The table separates device checks from inherited support; build success alone does not prove device behavior. No tagged binary release is announced here.
 

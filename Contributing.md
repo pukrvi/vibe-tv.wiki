@@ -58,6 +58,6 @@ Maintain upstream attribution and license notices. Separate refactoring from unr
 
 Be respectful, specific and patient. Critique code and behavior, not people. Harassment, discriminatory remarks and sharing another person's private information are unacceptable. Maintainers may remove harmful content or restrict participation. Raise a concern privately with a repository maintainer through an available contact channel; do not post sensitive details publicly.
 
-For suspected vulnerabilities, follow [SECURITY.md](https://github.com/pukrvi/vibe-tv/wiki/Security). For the current feature status, start at [README.md](https://github.com/pukrvi/vibe-tv/wiki/Home).
+For suspected vulnerabilities, follow [SECURITY.md](https://github.com/pukrvi/vibe-tv/wiki/Security). For the current feature status, start at [README.md](https://github.com/pukrvi/vibe-tv/blob/main/README.md).
 
 Source: [CONTRIBUTING.md](https://github.com/pukrvi/vibe-tv/blob/main/CONTRIBUTING.md). This page is generated; edit the source guide.

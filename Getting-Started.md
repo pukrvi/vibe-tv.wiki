@@ -1,6 +1,6 @@
 # Installing Vibe TV
 
-[Back to the project](https://github.com/pukrvi/vibe-tv/wiki/Home) · [Hardware and app results](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps)
+[Back to the project](https://github.com/pukrvi/vibe-tv/blob/main/README.md) · [Hardware and app results](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps)
 
 Build from this repository for Vibe TV changes. Settings displays Vibe TV; Android still lists the installed app as Free My TV, package `io.freemytv`. Builds produce `FreeMyTV.apk`, `FreeMyTV-webos.ipk` and `FreeMyTV-tizen.wgt`. Those identifiers preserve update compatibility. Upstream downloads and freemytv.io distribute Free My TV, not this fork; this guide does not announce a Vibe TV binary release.
 
