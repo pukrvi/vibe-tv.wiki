@@ -134,5 +134,4 @@ The current TCL firmware exposes the background-start operation as `APP_AUTO_STA
 
 For exact ADB commands, capture names, screenshot inspection, and the remote verification sequence, follow [ANDROID_TV_TESTING.md](https://github.com/pukrvi/vibe-tv/blob/main/ANDROID_TV_TESTING.md). For a settings build, also inspect the divider and continuous document, jump to Screensaver and confirm Preferences follows below, cross section boundaries from the right column, inspect long Shelf lists, and verify Back/cancel behavior. A build passing compilation does not replace visual inspection on the TV.
 
----
-Source: [DESIGN.md](https://github.com/pukrvi/vibe-tv/blob/main/DESIGN.md). Edit the repository source, then run `python3 tools/sync_wiki.py`.
+Source: [DESIGN.md](https://github.com/pukrvi/vibe-tv/blob/main/DESIGN.md). This page is generated; edit the source guide.

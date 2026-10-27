@@ -1,6 +1,6 @@
 # Hardware and app compatibility
 
-[Project](https://github.com/pukrvi/vibe-tv/blob/main/README.md) · [Feature status](https://github.com/pukrvi/vibe-tv/wiki/Features) · [Report your device](https://github.com/pukrvi/vibe-tv/blob/main/.github/ISSUE_TEMPLATE/hardware_report.yml)
+[Project](https://github.com/pukrvi/vibe-tv/wiki/Home) · [Feature status](https://github.com/pukrvi/vibe-tv/wiki/Features) · [Report your device](https://github.com/pukrvi/vibe-tv/blob/main/.github/ISSUE_TEMPLATE/hardware_report.yml)
 
 Reviewed October 27, 2026. Compatibility belongs to an exact device, firmware, app version and build. A logo on the dock proves neither playback nor resume support. “Not tested” is not a failure or a promise.
 
@@ -37,5 +37,4 @@ Keep the documented safety exceptions: launcher switching is refused on Amazon F
 
 Please open a hardware report in this repository, including unsuccessful tests. Give the exact manufacturer, retail model, reported model code, OS/API, firmware, app versions, commit/build and steps. Report **launch, metadata capture, progress, artwork, reopen, exact-position resume, remote buttons, reboot and Original recovery separately**. Attach sanitized screenshots when useful. You may contribute a documentation-only PR adding a matrix row linked to your report; maintainers review evidence before marking a feature verified.
 
----
-Source: [COMPATIBILITY.md](https://github.com/pukrvi/vibe-tv/blob/main/COMPATIBILITY.md). Edit the repository source, then run `python3 tools/sync_wiki.py`.
+Source: [COMPATIBILITY.md](https://github.com/pukrvi/vibe-tv/blob/main/COMPATIBILITY.md). This page is generated; edit the source guide.

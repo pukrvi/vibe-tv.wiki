@@ -24,5 +24,4 @@ Keep `config.properties`, API tokens, pairing codes, certificates, signing keys 
 
 The owner-approved support procedure can reversibly disable Google feedback, Play Movies and printing through HomeMode. It journals original states and is restored through Original recovery or the watchdog. This is not a default removal policy. Calendar sync and functional TCL/security services remain enabled; this does not establish zero telemetry. Profiling reports stay local or contain sanitized counters. See [the device results](https://github.com/pukrvi/vibe-tv/wiki/Performance).
 
----
-Source: [PRIVACY.md](https://github.com/pukrvi/vibe-tv/blob/main/PRIVACY.md). Edit the repository source, then run `python3 tools/sync_wiki.py`.
+Source: [PRIVACY.md](https://github.com/pukrvi/vibe-tv/blob/main/PRIVACY.md). This page is generated; edit the source guide.

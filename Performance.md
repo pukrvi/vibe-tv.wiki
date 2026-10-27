@@ -2,7 +2,7 @@
 
 ## Three-state comparison
 
-![Three-state Home response and available-memory comparison](https://raw.githubusercontent.com/wiki/pukrvi/vibe-tv/images/comparison.png)
+![Three-state Home response and available-memory comparison](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/performance/comparison.png)
 
 | About snapshot | Original Google TV | Vibe TV before optimization | Optimized + restart |
 |---|---:|---:|---:|
@@ -14,7 +14,7 @@ Original is a retained historical reading; pre-optimization Vibe is the owner's 
 
 ## Shareable performance highlights
 
-![Snapshot changes with explicit comparison baselines](https://raw.githubusercontent.com/wiki/pukrvi/vibe-tv/images/highlights.png)
+![Snapshot changes with explicit comparison baselines](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/performance/highlights.png)
 
 - **59% lower Home response time:** (219 − 90) / 219 = 58.9%, versus pre-optimization Vibe.
 - **15% more available memory:** (782 − 680) / 680 = 15.0%, versus pre-optimization Vibe.
@@ -36,7 +36,7 @@ was not remeasured; no factory-mode switch was performed.
 
 ## Actual TV About screen
 
-![TCL Android 12 About screen showing saved Original and refreshed Vibe TV measurements](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/tcl-g10-about-performance.png)
+![TCL Android 12 About screen showing saved Original and refreshed Vibe TV measurements](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/tcl-g10-about-performance.png)
 
 Captured directly from the TV on 27 October 2026, after the optimization/restart session; inspected at
 1920×1080. Vibe TV shows **90 ms Home button, 782 MB available, 71 MB Home process memory**.
@@ -135,5 +135,4 @@ The TV is left on Home. APK SHA-256: `7c00e520ab57f0a28cd4cbd643b9dd50db0c10978e
 
 Raw numerical results are in [audits](https://github.com/pukrvi/vibe-tv/blob/main/documentation/audits). Trace files and private checkpoints remain local.
 
----
-Source: [documentation/TCL_G10_OPTIMIZATION.md](https://github.com/pukrvi/vibe-tv/blob/main/documentation/TCL_G10_OPTIMIZATION.md). Edit the repository source, then run `python3 tools/sync_wiki.py`.
+Source: [documentation/TCL_G10_OPTIMIZATION.md](https://github.com/pukrvi/vibe-tv/blob/main/documentation/TCL_G10_OPTIMIZATION.md). This page is generated; edit the source guide.

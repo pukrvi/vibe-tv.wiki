@@ -1,6 +1,6 @@
 # Vibe TV screenshot record
 
-[Project](https://github.com/pukrvi/vibe-tv/blob/main/README.md) · [Feature register](https://github.com/pukrvi/vibe-tv/wiki/Features) · [Settings polish evidence](https://github.com/pukrvi/vibe-tv/blob/main/design/SETTINGS_CLARITY_VERIFICATION.md) · [Earlier Settings evidence](https://github.com/pukrvi/vibe-tv/blob/main/design/SETTINGS_VERIFICATION.md)
+[Project](https://github.com/pukrvi/vibe-tv/wiki/Home) · [Feature register](https://github.com/pukrvi/vibe-tv/wiki/Features) · [Settings polish evidence](https://github.com/pukrvi/vibe-tv/blob/main/design/SETTINGS_CLARITY_VERIFICATION.md) · [Earlier Settings evidence](https://github.com/pukrvi/vibe-tv/blob/main/design/SETTINGS_VERIFICATION.md)
 
 Updated October 27, 2026. These are genuine 1920 × 1080 TCL Android 12 captures, inspected at full resolution. The current Settings captures come from `b88a229` (Vibe TV branding and clearer destinations) built on integrated main `a493c66`, preserving Settings `e740614` and playback `9d4473b`. The home capture is refreshed from `3e382d0`, which includes that Settings polish plus branded app-art fallback cards. Alternative-theme captures below remain earlier device evidence, identified individually. These are source-build captures, not screenshots of a tagged binary release. Theme-picker thumbnails are illustrations; full-screen views are actual device captures.
 
@@ -20,37 +20,37 @@ The source captures live under `/tmp/free-my-tv-tv-check/`. The refreshed home/a
 
 ## Final home
 
-![Vibe TV 1 final installed home](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/home-playback.png)
+![Vibe TV 1 final installed home](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/home-playback.png)
 
 The image is an unedited hardware capture. The user requested an artwork-led gallery view, so logo-only entries were removed using the existing long-press menu before capture; this does not add thumbnail support to Netflix or JioHotstar. [The same build before cleanup](https://github.com/pukrvi/vibe-tv/blob/main/documentation/screenshots/playback-app-art.png) records Netflix’s branded fallback. Provider limits remain in [PLAYBACK_STATUS.md](https://github.com/pukrvi/vibe-tv/blob/main/PLAYBACK_STATUS.md).
 
 ## Theme selection
 
-![Final Settings theme picker](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/settings-themes.png)
+![Final Settings theme picker](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/settings-themes.png)
 
 ## Home Layout: ordering and visibility
 
-![Vibe TV 1 Home Layout editor](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/settings-sections.png)
+![Vibe TV 1 Home Layout editor](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/settings-sections.png)
 
 ## Preferences
 
-![Preferences after navigating down from Screensaver](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/settings-preferences.png)
+![Preferences after navigating down from Screensaver](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/settings-preferences.png)
 
 Language, temperature, Appearance and navigation sounds live here. Appearance means automatic/light/dark; Themes selects the home design.
 
 ## Continuous settings
 
-![Widgets and subsequent Shelf content](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/settings-widgets.png)
+![Widgets and subsequent Shelf content](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/settings-widgets.png)
 
 ## Additional home designs
 
-![Lamplight on the TCL TV](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/theme-lamplight.png)
+![Lamplight on the TCL TV](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/theme-lamplight.png)
 
-![Simba original upstream home on the TCL TV](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/theme-simba.png)
+![Simba original upstream home on the TCL TV](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/theme-simba.png)
 
 ## TCL performance after restart
 
-![About this TV performance snapshot](https://github.com/pukrvi/vibe-tv/raw/refs/heads/main/documentation/screenshots/tcl-g10-about-performance.png)
+![About this TV performance snapshot](https://raw.githubusercontent.com/pukrvi/vibe-tv/main/documentation/screenshots/tcl-g10-about-performance.png)
 
 Captured October 27, 2026 from optimization implementation `2554711` on the TCL Smart TV Pro, Android 12, at 1920×1080 after one restart. Inspected for visual clarity and private information. The current Vibe column shows 90 ms / 782 MB / 71 MB; MB labels represent MiB. Original values are retained historical measurements, not a fresh comparison. [Measurement method and limits](https://github.com/pukrvi/vibe-tv/wiki/Performance). Later recovery/cache hardening has host coverage but is not represented by this installed build.
 
@@ -60,5 +60,4 @@ After runtime changes, capture an identifiable combined build and record commit,
 
 `docs/assets/` and `.github/preview.webp` contain inherited upstream demos; they are not current Vibe TV acceptance evidence.
 
----
-Source: [documentation/SCREENSHOTS.md](https://github.com/pukrvi/vibe-tv/blob/main/documentation/SCREENSHOTS.md). Edit the repository source, then run `python3 tools/sync_wiki.py`.
+Source: [documentation/SCREENSHOTS.md](https://github.com/pukrvi/vibe-tv/blob/main/documentation/SCREENSHOTS.md). This page is generated; edit the source guide.

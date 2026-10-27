@@ -1,10 +1,8 @@
 # Feature register
 
-[Project](https://github.com/pukrvi/vibe-tv/blob/main/README.md) · [Compatibility](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps) · [Contributing](https://github.com/pukrvi/vibe-tv/wiki/Contributing)
+[Project](https://github.com/pukrvi/vibe-tv/wiki/Home) · [Compatibility](https://github.com/pukrvi/vibe-tv/wiki/Hardware-and-Apps) · [Contributing](https://github.com/pukrvi/vibe-tv/wiki/Contributing)
 
-Updated October 27, 2026 after combining the three chats into `main`. Home baseline `b920f4a`, playback `9d4473b` and Settings `e740614` are preserved in merge history. The integrated runtime matches the final device-tested Settings source exactly; the playback regression tools are also retained. This is a source integration, not a tagged binary release.
-
-**Device checked** means only the physical-TV paths described below. **Inherited** means upstream behavior without new fork verification. A passing build alone does not establish device support.
+The October 27, 2026 integration combined Home `b920f4a`, playback `9d4473b` and Settings `e740614`. Later Settings polish, branded fallbacks and TCL optimization are recorded in the linked reports. The table separates device checks from inherited support; build success alone does not prove device behavior. No tagged binary release is announced here.
 
 | Area | Status and scope | Implementation | Limits / next work |
 |---|---|---|---|
@@ -35,5 +33,4 @@ The earlier combined Home/playback build survived one approved reboot and retain
 4. Refresh reviewed screenshots from the same runtime, and update this register, compatibility and privacy documentation.
 5. Release notes must distinguish verified fixes, inherited behavior, migrations and known limits. Upload only artifacts matching the recorded source and existing signing keys; a documentation change is not a binary release.
 
----
-Source: [FEATURES.md](https://github.com/pukrvi/vibe-tv/blob/main/FEATURES.md). Edit the repository source, then run `python3 tools/sync_wiki.py`.
+Source: [FEATURES.md](https://github.com/pukrvi/vibe-tv/blob/main/FEATURES.md). This page is generated; edit the source guide.
